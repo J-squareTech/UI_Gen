@@ -8,6 +8,7 @@ import { AuthDialog } from "@/components/auth/AuthDialog";
 import { signOut } from "@/actions";
 import { getProjects } from "@/actions/get-projects";
 import { createProject } from "@/actions/create-project";
+import { ThemeToggle } from "@/components/theme-toggle";
 import {
   Popover,
   PopoverContent,
@@ -95,7 +96,8 @@ export function HeaderActions({ user, projectId }: HeaderActionsProps) {
   if (!user) {
     return (
       <>
-        <div className="flex gap-2">
+        <div className="flex gap-2 items-center">
+          <ThemeToggle />
           <Button variant="outline" className="h-8" onClick={handleSignInClick}>
             Sign In
           </Button>
@@ -159,6 +161,8 @@ export function HeaderActions({ user, projectId }: HeaderActionsProps) {
         <Plus className="h-4 w-4" />
         New Design
       </Button>
+
+      <ThemeToggle />
 
       <Button
         variant="ghost"

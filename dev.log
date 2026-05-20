@@ -1,0 +1,15 @@
+
+> uigen@0.1.0 dev
+> set NODE_OPTIONS=--require ./node-compat.cjs && next dev --turbopack
+
+ ⚠ Port 3000 is in use, using available port 3001 instead.
+   ▲ Next.js 15.3.3 (Turbopack)
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.1.132:3001
+   - Environments: .env
+
+ ✓ Starting...
+Slow filesystem detected. If C:\Users\POISSON FRAIS CO.LTD\Downloads\uigen\.next is a network drive, consider moving it to a local folder. If you have an antivirus enabled, consider excluding your project directory.
+ ○ Compiling middleware ...
+ ✓ Compiled middleware in 25.2s
+ ✓ Ready in 174.6s
